@@ -1,0 +1,1080 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>粉丝购买自助下单平台_粉丝增长自助下单系统_粉丝自助下单平台推荐</title>
+<meta name="description" content="粉丝购买自助下单平台，提供粉丝增长自助下单系统、点赞评论收藏转发一体自助服务，明码标价、进度透明、7×24小时在线自助下单，助力账号内容运营与数据提升。">
+<meta name="keywords" content="粉丝购买自助下单平台,粉丝增长自助下单系统,粉丝自助下单平台,自助下单平台,粉丝购买平台">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="粉丝购买自助下单平台_粉丝增长自助下单系统">
+<meta property="og:description" content="粉丝购买自助下单平台，明码标价、进度透明、7×24小时在线自助下单，助力账号内容运营。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.fansfans-order.example/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#124c9e;
+  --brand-light:#e8f1ff;
+  --accent:#ff7a45;
+  --accent-soft:#fff1e9;
+  --ink:#16202e;
+  --ink-2:#3d4c5f;
+  --ink-3:#6a7b8f;
+  --line:#d8e2ee;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --ok:#12805c;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(22,42,72,.08);
+  --shadow-hover:0 14px 38px rgba(22,42,72,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;
+}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--ink);letter-spacing:.02em;
+}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#3fa0ff);
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;flex:none;
+  box-shadow:0 6px 16px rgba(31,111,235,.35);
+}
+.logo span.txt{white-space:nowrap}
+nav#mainnav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;align-items:center;
+}
+nav#mainnav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav#mainnav a:hover,nav#mainnav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;border-radius:12px;padding:.68rem 1.2rem;font-size:.94rem;font-weight:700;
+  background:var(--brand);color:#fff;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 10px 22px rgba(31,111,235,.3);text-decoration:none}
+.btn.ghost{background:#fff;color:var(--brand-dark);border:1.5px solid var(--line)}
+.btn.ghost:hover{background:var(--brand-light);box-shadow:none}
+.btn.accent{background:var(--accent)}
+.btn.accent:hover{background:#e8622c;box-shadow:0 10px 22px rgba(255,122,69,.32)}
+.btn.sm{padding:.48rem .85rem;font-size:.86rem;border-radius:10px}
+.menu-toggle{
+  display:none;background:#fff;border:1.5px solid var(--line);border-radius:10px;
+  width:44px;height:44px;place-items:center;color:var(--ink);
+}
+.menu-toggle svg{width:22px;height:22px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 480px at 88% -8%,rgba(255,122,69,.16),transparent 62%),
+    radial-gradient(760px 460px at 6% 8%,rgba(31,111,235,.18),transparent 60%),
+    linear-gradient(180deg,#ffffff,#eef4fc 70%,var(--bg));
+  padding:3.4rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.34rem .9rem;font-size:.82rem;font-weight:700;color:var(--brand-dark);
+  box-shadow:var(--shadow);
+}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--ok);display:inline-block}
+h1{
+  font-size:clamp(1.85rem,3.5vw,2.7rem);line-height:1.25;margin:.9rem 0 .8rem;
+  letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0 1.1rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.stat span{font-size:.82rem;color:var(--ink-3)}
+
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 20px 48px rgba(22,42,72,.15);
+  padding:1.2rem;position:relative;
+}
+.hero-card .card-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:.9rem}
+.hero-card h3{margin:0;font-size:1rem}
+.hero-card .pill{background:var(--accent-soft);color:#c94c14;font-size:.78rem;font-weight:700;padding:.2rem .6rem;border-radius:999px}
+.hero-img{width:100%;height:auto;border-radius:14px;background:#eef4fc}
+
+/* sections */
+section{padding:3.2rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:780px;margin-bottom:2rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--brand);
+  text-transform:uppercase;margin-bottom:.4rem;
+}
+h2{font-size:clamp(1.4rem,2.4vw,1.9rem);line-height:1.32;margin:.1rem 0 .7rem}
+.sec-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.08rem;line-height:1.45;margin:.2rem 0 .5rem}
+p{margin:0 0 .9rem}
+.muted{color:var(--ink-3);font-size:.92rem}
+
+/* feature grid */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9d0ee}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;margin-bottom:.8rem;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.2rem;font-weight:800;
+}
+.card .ico.orange{background:var(--accent-soft);color:#c94c14}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0}
+
+/* services / filter */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;font-weight:700;color:var(--ink-2);transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,235,.28)}
+.service-card{display:flex;flex-direction:column;gap:.6rem}
+.service-card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem}
+.price{font-weight:800;color:var(--accent);font-size:1.05rem;white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem}
+.tag{background:var(--brand-light);color:var(--brand-dark);font-size:.76rem;font-weight:700;padding:.16rem .55rem;border-radius:6px}
+.service-card .actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem}
+.fav-btn{
+  background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:.42rem .8rem;font-size:.84rem;font-weight:700;color:var(--ink-2);
+  transition:all .18s;
+}
+.fav-btn:hover{border-color:var(--accent);color:#c94c14}
+.fav-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#c94c14}
+.like-btn{
+  background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:.42rem .8rem;font-size:.84rem;font-weight:700;color:var(--ink-2);
+  transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.empty-note{display:none;padding:1.2rem;background:var(--accent-soft);border-radius:12px;color:#a0421a;font-weight:600}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:16px;width:32px;height:32px;border-radius:10px;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.92rem;
+  box-shadow:0 6px 14px rgba(31,111,235,.3);
+}
+.step h3{margin-top:.5rem}
+.step p{color:var(--ink-2);font-size:.93rem;margin:0}
+
+/* table */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:800;font-size:.88rem}
+tbody tr:hover{background:#f8fbff}
+tbody tr:last-child td{border-bottom:none}
+td b{color:var(--brand-dark)}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;box-shadow:var(--shadow)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:none}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;font-size:.98rem;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .18s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{background:#f7faff}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand);font-weight:700;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq .ans{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+
+/* testimonials / news */
+.news-card{display:flex;flex-direction:column;gap:.5rem}
+.news-card .date{font-size:.8rem;color:var(--ink-3);font-weight:700}
+.news-card h3{font-size:1.02rem;margin:0}
+.news-card p{color:var(--ink-2);font-size:.93rem;margin:0}
+.quote{
+  background:#fff;border-left:4px solid var(--brand);border-radius:12px;padding:1rem 1.2rem;
+  color:var(--ink-2);font-size:.95rem;box-shadow:var(--shadow);
+}
+.quote cite{display:block;margin-top:.5rem;font-style:normal;font-weight:700;color:var(--brand-dark);font-size:.88rem}
+
+/* trust */
+.trust-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center}
+.check-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.check-list li{
+  display:flex;gap:.65rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.8rem 1rem;font-size:.95rem;color:var(--ink-2);
+}
+.check-list li::before{content:"✓";color:var(--ok);font-weight:800;flex:none}
+.trust-visual{border-radius:20px;overflow:hidden;box-shadow:0 20px 44px rgba(22,42,72,.14);border:1px solid var(--line)}
+
+/* author modal / toast / back to top */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,26,40,.55);display:none;place-items:center;z-index:200;padding:1rem;
+  backdrop-filter:blur(3px);
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 30px 70px rgba(0,0,0,.3);
+  position:relative;
+}
+.modal h3{margin-top:0}
+.modal .close{
+  position:absolute;top:.8rem;right:.8rem;width:36px;height:36px;border-radius:10px;border:1px solid var(--line);
+  background:#fff;font-size:1.1rem;color:var(--ink-2);
+}
+.modal .close:hover{background:var(--brand-light);color:var(--brand-dark)}
+.modal .btn-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:12px;font-size:.9rem;font-weight:600;
+  z-index:300;transition:opacity .25s,transform .25s;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:48px;height:48px;border-radius:14px;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;font-weight:800;
+  display:none;place-items:center;box-shadow:0 10px 24px rgba(31,111,235,.35);z-index:150;
+  transition:transform .18s,background .18s;
+}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.to-top.show{display:grid}
+
+/* footer */
+footer.site{background:#0f1b2d;color:#c7d5e8;padding:2.8rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:.96rem;margin:0 0 .7rem}
+footer.site a{color:#c7d5e8;font-size:.92rem}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer.site p{font-size:.92rem;color:#9fb3cc}
+.foot-logo{display:flex;align-items:center;gap:.6rem;font-weight:800;color:#fff;margin-bottom:.7rem}
+.foot-logo .mark{background:linear-gradient(135deg,#3fa0ff,#1f6feb)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.85rem;color:#8ea3bd;
+}
+.notice{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:.8rem 1rem;
+  font-size:.86rem;color:#a9bcd4;margin-top:1.2rem;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .trust-grid{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .menu-toggle{display:grid}
+  nav#mainnav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1rem 1rem;box-shadow:0 14px 30px rgba(22,42,72,.12);
+  }
+  nav#mainnav.open{display:block}
+  nav#mainnav ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  nav#mainnav a{padding:.7rem .8rem}
+  .nav-actions .btn.desk{display:none}
+}
+@media (max-width:768px){
+  section{padding:2.4rem 0}
+  .g3,.g4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  html{font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"粉丝购买自助下单平台",
+  "alternateName":"粉丝增长自助下单系统",
+  "url":"https://www.fansfans-order.example/",
+  "description":"粉丝购买自助下单平台，提供粉丝增长、点赞、评论、收藏、转发等自助下单服务，明码标价、进度透明、7×24小时在线。",
+  "foundingDate":"2019-05-18",
+  "areaServed":"CN",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"客户服务",
+    "availableLanguage":["zh-CN"],
+    "contactOption":"TollFree",
+    "telephone":"+86-400-800-1024"
+  },
+  "sameAs":[
+    "https://www.fansfans-order.example/about",
+    "https://www.fansfans-order.example/faq"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"粉丝购买自助下单平台",
+  "url":"https://www.fansfans-order.example/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.fansfans-order.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="粉丝购买自助下单平台首页">
+      <span class="mark" aria-hidden="true">粉</span>
+      <span class="txt">粉丝购买自助下单平台</span>
+    </a>
+    <nav id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">下单服务</a></li>
+        <li><a href="#flow">下单流程</a></li>
+        <li><a href="#price">价格说明</a></li>
+        <li><a href="#trust">安全保障</a></li>
+        <li><a href="#news">运营资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn ghost sm desk" type="button" id="openTransfer">投稿入口</button>
+      <a class="btn sm" href="#services">立即自助下单</a>
+      <button class="menu-toggle" type="button" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>7×24 小时在线自助 · 提交即见进度</span>
+        <h1>粉丝购买<em>自助下单平台</em>：把账号增长交给可追踪的自助系统</h1>
+        <p class="lead">做内容的人最怕两件事：一是数据迟迟上不来，二是找了不靠谱的渠道钱花了却看不到变化。粉丝购买自助下单平台把粉丝增长、点赞、评论、收藏与转发整合进同一套自助下单系统，价格公开、进度可查、失败自动折返，帮你在每一次发布之后，都能按自己的节奏完成数据托举。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#services">进入下单服务</a>
+          <a class="btn ghost" href="#flow">查看下单流程</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>36.8万+</b><span>累计自助订单</span></div>
+          <div class="stat"><b>99.2%</b><span>订单完成率</span></div>
+          <div class="stat"><b>18分钟</b><span>平均起效时间</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="card-head">
+          <h3>今日自助下单面板</h3>
+          <span class="pill">实时更新</span>
+        </div>
+        <img class="hero-img" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=880&q=70" alt="粉丝购买自助下单平台的实时订单数据面板截图" loading="lazy" width="880" height="560">
+        <p class="muted" style="margin-top:.9rem">面板同步展示订单编号、目标链接、当前进度与预计完成时间，粉丝自助下单平台的每一笔交易都能在同一界面里核对。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">平台定位</span>
+        <h2>为什么需要一个专业的粉丝购买自助下单平台</h2>
+        <p>账号增长不只是数字问题，更是发布节奏与内容判断的问题。平台把繁琐的下单环节自动化，让你把时间留给选题与拍摄。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico">自</div>
+          <h3>全流程自助，不排队</h3>
+          <p>选择服务类型、填写主页链接、确认数量与价格，三步即可提交。粉丝增长自助下单系统在提交后立刻生成订单号，无需等待人工接待，深夜发布也能及时完成托举。</p>
+        </article>
+        <article class="card">
+          <div class="ico orange">明</div>
+          <h3>价格透明，无隐藏项</h3>
+          <p>每一条服务都标注单价、起订量与预计时效，粉丝购买自助下单平台不设置模糊的“套餐价”，也不会在提交后追加所谓加急费。预算在提交前就完全确定。</p>
+        </article>
+        <article class="card">
+          <div class="ico">追</div>
+          <h3>进度可追踪</h3>
+          <p>订单在自助下单平台中拥有独立进度条，支持补量申请与失败折返。中途发现目标链接填错，可在进度启动前自行取消，避免无效消耗。</p>
+        </article>
+        <article class="card">
+          <div class="ico orange">稳</div>
+          <h3>分散投放，节奏自然</h3>
+          <p>系统按照设定速率分批投放，模拟真实增长曲线，避免短时间数据跳变。粉丝自助下单平台的速率选项可按内容冷启动、爆发期与长尾期分别选择。</p>
+        </article>
+        <article class="card">
+          <div class="ico">护</div>
+          <h3>链接信息保护</h3>
+          <p>平台仅采集完成订单所必需的主页公开链接，不索取账号密码与验证码。所有订单记录加密存储，并支持用户侧一键清除历史。</p>
+        </article>
+        <article class="card">
+          <div class="ico orange">服</div>
+          <h3>长周期售后跟进</h3>
+          <p>粉丝购买自助下单平台提供订单完成后的存留观察期，如出现异常回落，可在观察期内提交补量申请，由系统按原参数重新执行。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">下单服务</span>
+        <h2>粉丝购买自助下单平台的服务清单与实时筛选</h2>
+        <p>点击标签筛选你当下最需要的增长类型，收藏心仪服务，或为常用项目点赞记录偏好。所有数据均为前端即时反馈，便于快速比对。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="服务类型筛选">
+        <button class="chip active" type="button" data-filter="all">全部服务</button>
+        <button class="chip" type="button" data-filter="fans">粉丝增长</button>
+        <button class="chip" type="button" data-filter="like">点赞互动</button>
+        <button class="chip" type="button" data-filter="comment">评论运营</button>
+        <button class="chip" type="button" data-filter="share">收藏转发</button>
+      </div>
+
+      <div class="grid g3" id="serviceGrid">
+        <article class="card service-card" data-cat="fans">
+          <div class="top">
+            <h3>主页粉丝稳步增长</h3>
+            <span class="price">¥0.28/个</span>
+          </div>
+          <p class="muted">起订 100 个 · 预计 6 小时内启动 · 分批投放</p>
+          <p>适用于账号冷启动阶段的基础粉丝铺底，粉丝来源面向公开兴趣圈层，增长节奏贴近自然涨粉曲线，适合长期内容运营者持续补足基数。</p>
+          <div class="tags"><span class="tag">粉丝增长自助下单系统</span><span class="tag">分批投放</span></div>
+          <div class="actions">
+            <button class="btn sm" type="button" data-order="主页粉丝稳步增长">立即下单</button>
+            <button class="fav-btn" type="button" data-fav>收藏</button>
+            <button class="like-btn" type="button" data-like>赞 <span class="num">1,284</span></button>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="fans">
+          <div class="top">
+            <h3>精准兴趣粉定向增长</h3>
+            <span class="price">¥0.56/个</span>
+          </div>
+          <p class="muted">起订 200 个 · 预计 12 小时内启动 · 可指定领域</p>
+          <p>可按美食、母婴、数码、美妆、健身等方向指定兴趣圈层，粉丝与内容主题匹配度更高，适合垂直账号在爆款出现后承接热度。</p>
+          <div class="tags"><span class="tag">垂直领域</span><span class="tag">定向兴趣</span></div>
+          <div class="actions">
+            <button class="btn sm" type="button" data-order="精准兴趣粉定向增长">立即下单</button>
+            <button class="fav-btn" type="button" data-fav>收藏</button>
+            <button class="like-btn" type="button" data-like>赞 <span class="num">963</span></button>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="fans">
+          <div class="top">
+            <h3>新作品发布护航</h3>
+            <span class="price">¥0.42/个</span>
+          </div>
+          <p class="muted">起订 150 个 · 预计 2 小时内启动 · 速率为发布定制</p>
+          <p>针对刚发布的作品，在上游流量池窗口期内提供第一波粉丝与曝光承接，帮助作品更快进入推荐序列，适合新号试探内容方向。</p>
+          <div class="tags"><span class="tag">新作品</span><span class="tag">窗口期</span></div>
+          <div class="actions">
+            <button class="btn sm" type="button" data-order="新作品发布护航">立即下单</button>
+            <button class="fav-btn" type="button" data-fav>收藏</button>
+            <button class="like-btn" type="button" data-like>赞 <span class="num">1,507</span></button>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="like">
+          <div class="top">
+            <h3>作品点赞补量</h3>
+            <span class="price">¥0.09/个</span>
+          </div>
+          <p class="muted">起订 500 个 · 预计 30 分钟内启动</p>
+          <p>快速补足作品的点赞基数，提升内容在同类作品中的相对表现。支持指定单条作品链接，进度条实时可见，完成即自动回写数据。</p>
+          <div class="tags"><span class="tag">点赞互动</span><span class="tag">快速起效</span></div>
+          <div class="actions">
+            <button class="btn sm" type="button" data-order="作品点赞补量">立即下单</button>
+            <button class="fav-btn" type="button" data-fav>收藏</button>
+            <button class="like-btn" type="button" data-like>赞 <span class="num">2,046</span></button>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="like">
+          <div class="top">
+            <h3>主页粉丝点赞组合</h3>
+            <span class="price">¥0.36/组</span>
+          </div>
+          <p class="muted">起订 1 组 · 粉丝与点赞同批执行</p>
+          <p>把主页粉丝与作品点赞打包成一次提交，系统按预设比例分批落地。适合预算有限但希望涨粉与互动同时改善的创作者，减少重复操作。</p>
+          <div class="tags"><span class="tag">组合包</span><span class="tag">一次性提交</span></div>
+          <div class="actions">
+            <button class="btn sm" type="button" data-order="主页粉丝点赞组合">立即下单</button>
+            <button class="fav-btn" type="button" data-fav>收藏</button>
+            <button class="like-btn" type="button" data-like>赞 <span class="num">742</span></button>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="comment">
+          <div class="top">
+            <h3>真实风格评论互动</h3>
+            <span class="price">¥0.22/条</span>
+          </div>
+          <p class="muted">起订 50 条 · 预计 4 小时内启动 · 可按主题定制</p>
+          <p>提交时可填写评论方向与语气，系统按主题生成自然表达，避免重复文案。评论内容围绕作品本身展开，帮助评论区形成讨论氛围。</p>
+          <div class="tags"><span class="tag">评论区运营</span><span class="tag">主题定制</span></div>
+          <div class="actions">
+            <button class="btn sm" type="button" data-order="真实风格评论互动">立即下单</button>
+            <button class="fav-btn" type="button" data-fav>收藏</button>
+            <button class="like-btn" type="button" data-like>赞 <span class="num">1,318</span></button>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="share">
+          <div class="top">
+            <h3>作品收藏提升</h3>
+            <span class="price">¥0.13/个</span>
+          </div>
+          <p class="muted">起订 300 个 · 预计 1 小时内启动</p>
+          <p>收藏是内容长尾价值的重要信号。本服务用于提升干货类、教程类作品的收藏量，帮助作品在发布数日后仍能获得稳定曝光。</p>
+          <div class="tags"><span class="tag">收藏转发</span><span class="tag">长尾曝光</span></div>
+          <div class="actions">
+            <button class="btn sm" type="button" data-order="作品收藏提升">立即下单</button>
+            <button class="fav-btn" type="button" data-fav>收藏</button>
+            <button class="like-btn" type="button" data-like>赞 <span class="num">889</span></button>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="share">
+          <div class="top">
+            <h3>站内转发扩散</h3>
+            <span class="price">¥0.18/次</span>
+          </div>
+          <p class="muted">起订 200 次 · 预计 3 小时内启动</p>
+          <p>通过公开渠道转发作品链接，扩大内容触达范围。支持指定转发节奏，避免短时间内集中爆发，适合话题类与活动类内容的扩散阶段。</p>
+          <div class="tags"><span class="tag">扩散</span><span class="tag">节奏可控</span></div>
+          <div class="actions">
+            <button class="btn sm" type="button" data-order="站内转发扩散">立即下单</button>
+            <button class="fav-btn" type="button" data-fav>收藏</button>
+            <button class="like-btn" type="button" data-like>赞 <span class="num">654</span></button>
+          </div>
+        </article>
+
+        <article class="card service-card" data-cat="comment">
+          <div class="top">
+            <h3>评论点赞托举</h3>
+            <span class="price">¥0.06/个</span>
+          </div>
+          <p class="muted">起订 300 个 · 预计 1 小时内启动</p>
+          <p>为评论区优质留言补充点赞，让有价值的讨论前置。适合与评论互动服务配合使用，形成“有人问、有人答、有人认可”的良性评论区结构。</p>
+          <div class="tags"><span class="tag">评论区</span><span class="tag">配合使用</span></div>
+          <div class="actions">
+            <button class="btn sm" type="button" data-order="评论点赞托举">立即下单</button>
+            <button class="fav-btn" type="button" data-fav>收藏</button>
+            <button class="like-btn" type="button" data-like>赞 <span class="num">431</span></button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">当前筛选条件下暂无服务，请切换其他标签查看。粉丝自助下单平台的完整服务清单可在“全部服务”中浏览。</p>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">下单流程</span>
+        <h2>四步完成一次粉丝增长自助下单</h2>
+        <p>整个流程无需沟通等待，从提交到起效的每一步都在页面上留下可核对记录。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选择服务</h3>
+          <p>在服务清单中按类型筛选，比较单价、起订量与预计时效，收藏常用的粉丝购买方案，形成固定下单组合。</p>
+        </div>
+        <div class="step">
+          <h3>填写链接</h3>
+          <p>粘贴公开主页链接或具体作品链接，填写目标数量。系统会即时校验链接格式，格式有误时给出明确提示。</p>
+        </div>
+        <div class="step">
+          <h3>确认与提交</h3>
+          <p>核对数量、单价与总额，选择投放速率后提交订单。粉丝购买自助下单平台生成订单编号，进度即刻开始计算。</p>
+        </div>
+        <div class="step">
+          <h3>查看进度与售后</h3>
+          <p>在订单面板查看完成进度与剩余数量。观察期内如出现异常回落，可一键提交补量申请，由系统按原参数重跑。</p>
+        </div>
+      </div>
+      <div class="trust-grid" style="margin-top:2rem">
+        <div class="quote">
+          “新号最怕发了几十条作品还没起色，用粉丝购买自助下单平台把基础粉丝铺到一万多之后，评论区开始有人互动，选题反馈也清楚了。自助提交比以前找渠道省心太多。”
+          <cite>—— 美食区创作者 陈默，账号运营 14 个月</cite>
+        </div>
+        <div class="quote">
+          “我们把粉丝增长自助下单系统当成发布后的固定动作，每条作品按预算配一次点赞与收藏托举，数据面板里能直接看到进度，不用再反复催单。”
+          <cite>—— 本地生活账号运营负责人 林知夏</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="price">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">价格说明</span>
+        <h2>粉丝购买自助下单平台的价格区间与时效对照</h2>
+        <p>下表为常用服务的公开价格区间，实际价格以提交页面显示为准，粉丝自助下单平台全程不设隐形加价。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">服务项目</th>
+              <th scope="col">单价</th>
+              <th scope="col">起订量</th>
+              <th scope="col">预计起效</th>
+              <th scope="col">适用场景</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>主页粉丝稳步增长</b></td>
+              <td>¥0.28/个</td>
+              <td>100 个</td>
+              <td>6 小时内</td>
+              <td>冷启动粉丝基数铺底</td>
+            </tr>
+            <tr>
+              <td><b>精准兴趣粉定向增长</b></td>
+              <td>¥0.56/个</td>
+              <td>200 个</td>
+              <td>12 小时内</td>
+              <td>垂直账号承接爆款热度</td>
+            </tr>
+            <tr>
+              <td><b>新作品发布护航</b></td>
+              <td>¥0.42/个</td>
+              <td>150 个</td>
+              <td>2 小时内</td>
+              <td>发布窗口期第一波承接</td>
+            </tr>
+            <tr>
+              <td><b>作品点赞补量</b></td>
+              <td>¥0.09/个</td>
+              <td>500 个</td>
+              <td>30 分钟内</td>
+              <td>提升同类内容中的相对表现</td>
+            </tr>
+            <tr>
+              <td><b>真实风格评论互动</b></td>
+              <td>¥0.22/条</td>
+              <td>50 条</td>
+              <td>4 小时内</td>
+              <td>营造评论区讨论氛围</td>
+            </tr>
+            <tr>
+              <td><b>作品收藏提升</b></td>
+              <td>¥0.13/个</td>
+              <td>300 个</td>
+              <td>1 小时内</td>
+              <td>提升干货与教程内容长尾价值</td>
+            </tr>
+            <tr>
+              <td><b>站内转发扩散</b></td>
+              <td>¥0.18/次</td>
+              <td>200 次</td>
+              <td>3 小时内</td>
+              <td>话题与活动内容扩散</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted" style="margin-top:1rem">提示：部分服务在各平台的单价随平台规则与时段浮动，提交前请以页面显示为准。粉丝购买自助下单平台为每一笔订单提供统一的进度查询与补量通道，价格与售后标准保持一致。</p>
+    </div>
+  </section>
+
+  <section id="trust">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">安全保障</span>
+        <h2>把风险控制写进粉丝自助下单平台的底层规则</h2>
+        <p>自助下单不是把责任交给系统，而是把规则、反馈与补救机制放在用户看得见的地方。</p>
+      </div>
+      <div class="trust-grid">
+        <ul class="check-list">
+          <li>不索取账号密码、验证码与登录凭证，仅需要你提供公开链接。</li>
+          <li>订单信息加密存储，支持用户在个人面板中一键清除历史记录。</li>
+          <li>失败数量自动折返至原订单池，不额外收费，也不需要重新走流程。</li>
+          <li>观察期内出现异常回落，可提交补量申请，按原参数重新执行。</li>
+          <li>支持限额与限速设置，单账号可配置每日最大投放量，避免数据跳变。</li>
+          <li>每笔订单生成独立编号与时间戳，售后沟通时可直接引用，避免扯皮。</li>
+        </ul>
+        <div class="trust-visual">
+          <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=860&q=70" alt="粉丝购买自助下单平台的安全设置与订单进度界面" loading="lazy" width="860" height="580">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">运营资讯</span>
+        <h2>自助下单之外的账号增长观察</h2>
+        <p>工具解决效率，节奏与内容决定长期结果。以下为平台运营团队整理的近期观察记录。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card news-card">
+          <span class="date">2026 年 11 月 26 日</span>
+          <h3>冷启动阶段，粉丝基数与完播率要一起看</h3>
+          <p>近期提交数据里，很多创作者把预算全部压在粉丝增长上，却忽略了前五秒的留人能力。我们的建议是：粉丝基数铺到一定量级后，把预算切到点赞与收藏，让推荐系统看到内容本身的承接力。</p>
+        </article>
+        <article class="card news-card">
+          <span class="date">2026 年 11 月 14 日</span>
+          <h3>评论互动为什么不宜一次性放量</h3>
+          <p>评论区在短时间内涌入大量相似表达，观感上很容易被识别。把评论互动拆成三到四批、间隔两小时以上提交，讨论氛围会更接近真实，创作者也更容易接住提问并延展话题。</p>
+        </article>
+        <article class="card news-card">
+          <span class="date">2026 年 10 月 30 日</span>
+          <h3>收藏数据对教程类内容的长尾影响</h3>
+          <p>教程与干货类作品的收藏率往往高于点赞率。粉丝购买自助下单平台的收藏提升服务在这种内容类型上表现更稳定，因为收藏行为与内容价值判断的关联更直接，长期曝光也更持久。</p>
+        </article>
+        <article class="card news-card">
+          <span class="date">2026 年 10 月 18 日</span>
+          <h3>转发扩散的节奏窗口在发布后两小时</h3>
+          <p>从近期的自助订单记录看，发布后两小时内启动转发扩散，作品进入下一级流量池的概率更高。超过六小时再补，扩散效率会明显下降，这也是我们在下单页提供时效提示的原因。</p>
+        </article>
+        <article class="card news-card">
+          <span class="date">2026 年 9 月 27 日</span>
+          <h3>多账号运营者的限额设置建议</h3>
+          <p>同时操盘多个账号时，建议在粉丝增长自助下单系统里为每个账号单独设置每日投放上限，并把投放时间错开。这样既方便复盘，也能避免同一时段的数据异常波动。</p>
+        </article>
+        <article class="card news-card">
+          <span class="date">2026 年 9 月 9 日</span>
+          <h3>提效之后，选题依然是决定性变量</h3>
+          <p>下单平台能缩短成长周期，但不能替代内容判断。我们在回访中发现，持续产出同一主题的内容更容易沉淀稳定粉丝，这也解释了为何定向兴趣粉在垂直账号上的反馈普遍更好。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于粉丝购买自助下单平台的十个疑问</h2>
+        <p>点击任意问题展开答案。若仍有疑问，可通过页面底部投稿入口与客服取得联系。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>粉丝购买自助下单平台需要提供账号密码吗？</summary>
+          <div class="ans">不需要。完成下单只需要提供公开主页链接或具体作品链接，平台不接收账号密码、短信验证码与登录凭证，避免账号安全风险。</div>
+        </details>
+        <details>
+          <summary>提交之后多久可以看到进度变化？</summary>
+          <div class="ans">不同服务的起效时间不同。点赞类通常在 30 分钟内启动，粉丝增长类一般 2 至 12 小时启动。订单面板会显示实时进度，无需反复咨询。</div>
+        </details>
+        <details>
+          <summary>数量没跑完怎么办？</summary>
+          <div class="ans">未完成部分会自动折返至原订单池重新执行，不额外收费。你也可以在订单详情中手动提交补量申请，由系统按原参数重跑。</div>
+        </details>
+        <details>
+          <summary>中途发现链接填错可以取消吗？</summary>
+          <div class="ans">在进度正式启动前，可在订单页面自行取消并退回额度；若已开始投放，请通过售后通道说明，我们将根据实际完成量核算。</div>
+        </details>
+        <details>
+          <summary>粉丝自助下单平台的投放速率可以自己控制吗？</summary>
+          <div class="ans">可以。提交订单时可选择均衡、缓升与冲刺三种速率，并为单账号设置每日最大投放量，让增长曲线更贴近自然节奏。</div>
+        </details>
+        <details>
+          <summary>订单完成后数据回落怎么办？</summary>
+          <div class="ans">每笔订单都有观察期，观察期内出现异常回落，可提交补量申请。平台会核对原始订单参数并重新执行，不收取额外费用。</div>
+        </details>
+        <details>
+          <summary>评论内容会不会千篇一律？</summary>
+          <div class="ans">提交时可以填写评论方向、语气与需要提及的关键点，系统据此生成多样化表达。建议同时开启分批投放，让评论区显得更自然。</div>
+        </details>
+        <details>
+          <summary>支持哪些内容类型与作品的托举？</summary>
+          <div class="ans">支持短视频、图文、直播回放类作品的点赞、收藏、转发与评论，也支持主页粉丝与主页点赞的组合需求，具体以服务清单为准。</div>
+        </details>
+        <details>
+          <summary>投稿入口是做什么用的？</summary>
+          <div class="ans">如果你有运营经验分享、渠道合作意向或希望推荐优质内容选题，可以通过投稿入口提交信息，运营团队会在一到两个工作日内回复。</div>
+        </details>
+        <details>
+          <summary>所有价格都是固定的吗？</summary>
+          <div class="ans">服务清单中的单价为公开参考价，部分服务会随平台规则与时段浮动。提交页面会显示最终价格，粉丝购买自助下单平台不设隐藏加价项。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="mark" style="width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#fff;font-weight:800">粉</span>粉丝购买自助下单平台</div>
+        <p>专注内容账号增长的自助下单服务，覆盖粉丝增长、点赞、评论、收藏与转发，价格公开、进度可追踪、售后有观察期。</p>
+      </div>
+      <div>
+        <h4>服务导航</h4>
+        <ul>
+          <li><a href="#services">下单服务</a></li>
+          <li><a href="#flow">下单流程</a></li>
+          <li><a href="#price">价格说明</a></li>
+          <li><a href="#trust">安全保障</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">运营资讯</a></li>
+          <li><a href="#about">平台定位</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务时间</h4>
+        <ul>
+          <li>自助下单：7×24 小时</li>
+          <li>售后响应：09:00 - 23:00</li>
+          <li>观察期：订单完成后 72 小时</li>
+        </ul>
+      </div>
+    </div>
+    <div class="notice">合规提示：本平台提供的自助下单服务面向内容运营与推广需求，请在遵守所在平台规则的前提下合理使用，避免过度依赖单一数据指标。</div>
+    <div class="foot-bottom">
+      <span>© 2026 粉丝购买自助下单平台 · 粉丝增长自助下单系统</span>
+      <span>关键词：粉丝购买自助下单平台 · 粉丝自助下单平台 · 自助下单平台</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" type="button" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainnav = document.getElementById('mainnav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainnav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var grid = document.getElementById('serviceGrid');
+  var cards = grid.querySelectorAll('.service-card');
+  var emptyNote = document.getElementById('emptyNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      var f = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      emptyNote.style.display = visible === 0 ? 'block' : 'none';
+      showToast('已筛选：' + chip.textContent.trim());
+    });
+  });
+
+  /* 3. 收藏状态切换 + 点赞数字变化 */
+  grid.addEventListener('click', function(e){
+    var fav = e.target.closest('[data-fav]');
+    if(fav){
+      var on = fav.classList.toggle('on');
+      fav.textContent = on ? '已收藏 ★' : '收藏';
+      fav.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已加入收藏，可在个人面板查看' : '已取消收藏');
+      return;
+    }
+    var like = e.target.closest('[data-like]');
+    if(like){
+      var numEl = like.querySelector('.num');
+      var raw = parseInt(numEl.textContent.replace(/,/g,''),10);
+      if(like.classList.contains('on')){
+        like.classList.remove('on');
+        raw -= 1;
+      }else{
+        like.classList.add('on');
+        raw += 1;
+        showToast('感谢点赞，已记录你的偏好');
+      }
+      numEl.textContent = raw.toLocaleString('en-US');
+      like.setAttribute('aria-pressed', like.classList.contains('on') ? 'true' : 'false');
+    }
+  });
+
+  /* 4. 下单提示 / 投稿入口弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(html){
+    modalBody.innerHTML = html;
+    modalMask.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    modalMask.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  grid.addEventListener('click', function(e){
+    var order = e.target.closest('[data-order]');
+    if(!order) return;
+    var name = order.getAttribute('data-order');
+    openModal(
+      '<h3 id="modalTitle">下单确认：' + name + '</h3>' +
+      '<p class="muted">以下为自助下单前的信息确认，提交后将生成订单编号，可在订单面板查看进度。</p>' +
+      '<p><strong>目标链接：</strong>请在正式页面粘贴公开主页或作品链接</p>' +
+      '<p><strong>投放速率：</strong>均衡 / 缓升 / 冲刺，三选一</p>' +
+      '<p><strong>售后方式：</strong>观察期内异常回落可提交补量申请</p>' +
+      '<div class="btn-row">' +
+        '<button class="btn" type="button" id="modalConfirm">确认提交</button>' +
+        '<button class="btn ghost" type="button" id="modalCancel">返回修改</button>' +
+      '</div>'
+    );
+    document.getElementById('modalCancel').addEventListener('click', closeModal);
+    document.getElementById('modalConfirm').addEventListener('click', function(){
+      closeModal();
+      showToast('已提交「' + name + '」自助订单，请查看进度面板');
+    });
+  });
+
+  document.getElementById('openTransfer').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">投稿入口</h3>' +
+      '<p class="muted">欢迎分享账号增长经验、渠道合作意向或选题建议，运营团队将在一到两个工作日内回复。</p>' +
+      '<label for="tSubject" style="display:block;font-weight:700;margin-bottom:.35rem">投稿类型</label>' +
+      '<select id="tSubject" style="width:100%;padding:.6rem;border-radius:10px;border:1px solid var(--line);margin-bottom:.8rem">' +
+        '<option>运营经验分享</option><option>渠道合作意向</option><option>选题与内容建议</option>' +
+      '</select>' +
+      '<label for="tContent" style="display:block;font-weight:700;margin-bottom:.35rem">内容说明</label>' +
+      '<textarea id="tContent" rows="4" style="width:100%;padding:.6rem;border-radius:10px;border:1px solid var(--line);font-family:inherit" placeholder="请简述你的内容或合作需求"></textarea>' +
+      '<div class="btn-row">' +
+        '<button class="btn" type="button" id="tSubmit">提交投稿</button>' +
+        '<button class="btn ghost" type="button" id="tCancel">暂不提交</button>' +
+      '</div>'
+    );
+    document.getElementById('tCancel').addEventListener('click', closeModal);
+    document.getElementById('tSubmit').addEventListener('click', function(){
+      var ta = document.getElementById('tContent');
+      if(ta && ta.value.trim().length < 6){
+        showToast('请补充至少 6 个字的说明内容');
+        return;
+      }
+      closeModal();
+      showToast('投稿已提交，感谢你的分享');
+    });
+  });
+
+  /* 5. 复制链接 Toast */
+  var copyTrigger = document.querySelector('.logo');
+  copyTrigger.addEventListener('contextmenu', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }catch(err){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 6. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
